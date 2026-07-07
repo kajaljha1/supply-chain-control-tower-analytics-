@@ -1,0 +1,5 @@
+PlantID,PlantName,Region,CapacityUnitsPerDay,PlantType
+PLANT-NORTH-01,Gurgaon Plant,North,220,Manufacturing
+PLANT-WEST-01,Vadodara Plant,West,200,Manufacturing
+PLANT-SOUTH-01,Bengaluru Plant,South,210,Manufacturing
+PLANT-EAST-01,Kolkata Plant,East,130,Assembly

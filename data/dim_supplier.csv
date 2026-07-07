@@ -1,0 +1,16 @@
+SupplierID,SupplierName,MaterialSupplied,Region,StandardLeadTimeDays
+SUP-001,Shree Plywood Industries,MDF,South,12
+SUP-002,National Laminates Co,Hinges,South,12
+SUP-003,Ashirwad Hardware,Hardware,South,10
+SUP-004,GreenBoard MDF Suppliers,Hinges,West,15
+SUP-005,Precision Hinges Pvt Ltd,Hinges,West,15
+SUP-006,Sunrise Timber Traders,Laminate,North,15
+SUP-007,Metro Fittings & Fasteners,Hardware,North,15
+SUP-008,EcoLam Surfaces,Hardware,West,12
+SUP-009,Diamond Plyboard Ltd,Hardware,South,10
+SUP-010,Superior Handles Mfg,Hinges,South,10
+SUP-011,Coastal Wood Imports,MDF,North,12
+SUP-012,United Laminate Works,Hardware,West,10
+SUP-013,Apex Hardware Solutions,Hinges,North,12
+SUP-014,Regal Plywood Co,Laminate,North,15
+SUP-015,Trident Fittings Ltd,MDF,East,12

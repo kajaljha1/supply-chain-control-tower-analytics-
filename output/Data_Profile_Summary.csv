@@ -1,0 +1,9 @@
+Dataset,Rows,Columns,DuplicateRows,MissingCells
+fact_orders,50000,19,0,59253
+dim_plant,4,5,0,0
+dim_product,50,6,0,0
+dim_customer,200,6,0,0
+dim_supplier,15,5,0,0
+fact_inventory,36200,8,0,0
+fact_procurement,5000,10,0,0
+dim_date,1096,10,0,0

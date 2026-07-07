@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,UnitPrice,StandardLeadTimeDays,MaterialType
+PROD-001,Modular Kitchen Unit 1,Modular Kitchen,54391,18,Laminate
+PROD-002,Wardrobe Unit 2,Wardrobe,25302,14,Laminate
+PROD-003,Wardrobe Unit 3,Wardrobe,60497,14,Plywood
+PROD-004,Modular Kitchen Unit 4,Modular Kitchen,43854,21,Laminate
+PROD-005,Modular Kitchen Unit 5,Modular Kitchen,18267,14,Plywood
+PROD-006,Wardrobe Unit 6,Wardrobe,37926,14,Plywood
+PROD-007,Modular Kitchen Unit 7,Modular Kitchen,47056,10,Plywood
+PROD-008,Wardrobe Unit 8,Wardrobe,16258,10,MDF
+PROD-009,Modular Kitchen Unit 9,Modular Kitchen,14371,18,Laminate
+PROD-010,Wardrobe Unit 10,Wardrobe,15943,21,Laminate
+PROD-011,Modular Kitchen Unit 11,Modular Kitchen,23913,10,Laminate
+PROD-012,Modular Kitchen Unit 12,Modular Kitchen,56447,14,MDF
+PROD-013,Modular Kitchen Unit 13,Modular Kitchen,25260,14,Laminate
+PROD-014,Wardrobe Unit 14,Wardrobe,58612,14,Plywood
+PROD-015,Modular Kitchen Unit 15,Modular Kitchen,13622,21,MDF
+PROD-016,Modular Kitchen Unit 16,Modular Kitchen,60669,14,Laminate
+PROD-017,Furniture Unit 17,Furniture,21046,18,Laminate
+PROD-018,Wardrobe Unit 18,Wardrobe,18787,21,Plywood
+PROD-019,Modular Kitchen Unit 19,Modular Kitchen,49427,21,MDF
+PROD-020,Furniture Unit 20,Furniture,49605,14,Laminate
+PROD-021,Modular Kitchen Unit 21,Modular Kitchen,21234,14,MDF
+PROD-022,Furniture Unit 22,Furniture,18954,21,Laminate
+PROD-023,Modular Kitchen Unit 23,Modular Kitchen,40043,10,Plywood
+PROD-024,Modular Kitchen Unit 24,Modular Kitchen,34386,21,MDF
+PROD-025,Wardrobe Unit 25,Wardrobe,47051,18,Plywood
+PROD-026,Wardrobe Unit 26,Wardrobe,53375,14,MDF
+PROD-027,Wardrobe Unit 27,Wardrobe,40254,21,Laminate
+PROD-028,Modular Kitchen Unit 28,Modular Kitchen,28128,14,Laminate
+PROD-029,Modular Kitchen Unit 29,Modular Kitchen,24644,18,MDF
+PROD-030,Wardrobe Unit 30,Wardrobe,59212,21,MDF
+PROD-031,Furniture Unit 31,Furniture,9342,10,Plywood
+PROD-032,Modular Kitchen Unit 32,Modular Kitchen,59146,18,Plywood
+PROD-033,Modular Kitchen Unit 33,Modular Kitchen,44258,14,Laminate
+PROD-034,Modular Kitchen Unit 34,Modular Kitchen,39037,21,Plywood
+PROD-035,Furniture Unit 35,Furniture,9908,21,MDF
+PROD-036,Furniture Unit 36,Furniture,27019,18,MDF
+PROD-037,Modular Kitchen Unit 37,Modular Kitchen,13951,10,MDF
+PROD-038,Modular Kitchen Unit 38,Modular Kitchen,63565,21,Plywood
+PROD-039,Modular Kitchen Unit 39,Modular Kitchen,23524,10,Plywood
+PROD-040,Modular Kitchen Unit 40,Modular Kitchen,48345,14,MDF
+PROD-041,Modular Kitchen Unit 41,Modular Kitchen,25449,10,Plywood
+PROD-042,Wardrobe Unit 42,Wardrobe,37287,14,Laminate
+PROD-043,Furniture Unit 43,Furniture,14565,10,Plywood
+PROD-044,Wardrobe Unit 44,Wardrobe,17184,10,Laminate
+PROD-045,Modular Kitchen Unit 45,Modular Kitchen,53558,14,Laminate
+PROD-046,Wardrobe Unit 46,Wardrobe,19302,18,Laminate
+PROD-047,Modular Kitchen Unit 47,Modular Kitchen,39110,18,Laminate
+PROD-048,Modular Kitchen Unit 48,Modular Kitchen,62894,10,Laminate
+PROD-049,Modular Kitchen Unit 49,Modular Kitchen,17446,18,MDF
+PROD-050,Wardrobe Unit 50,Wardrobe,40184,10,MDF

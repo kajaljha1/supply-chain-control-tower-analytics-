@@ -1,0 +1,60 @@
+QA Check,Passed,Details
+Syntax: supply_chain_analysis.py,True,"readsheet_warmup.py"", line 704, in _warm_collaboration_flows
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py"", line 30820, in hydrate_crdt_from_proto
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py"", line 749, in __call__
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py"", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+"
+Syntax: app.py,True,"readsheet_warmup.py"", line 704, in _warm_collaboration_flows
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py"", line 30820, in hydrate_crdt_from_proto
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py"", line 749, in __call__
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py"", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+"
+Full analysis execution,True,"st recent call last):
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py"", line 26, in warm_spreadsheet_runtime_on_startup
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py"", line 785, in warm_spreadsheet_runtime
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py"", line 720, in _warm_feature_flows
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py"", line 704, in _warm_collaboration_flows
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py"", line 30820, in hydrate_crdt_from_proto
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py"", line 749, in __call__
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py"", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+"
+Output exists: Data_Profile_Summary.csv,True,
+Output exists: Data_Quality_Summary.csv,True,
+Output exists: Analytical_Order_Table.csv,True,
+Output exists: SCM_KPI_Summary.csv,True,
+Output exists: Model_Comparison.csv,True,
+Output exists: Selected_Model_Threshold_Metrics.csv,True,
+Output exists: High_Risk_Order_Alerts.csv,True,
+Output exists: Supply_Chain_MIS_Report.xlsx,True,
+Analytical table row count > 0,True,50000
+No duplicate OrderLineID,True,0
+Three ML models evaluated,True,"['Logistic Regression', 'Decision Tree', 'Random Forest']"
+ROC AUC valid,True,"[0.6538264781050067, 0.6267783428528957, 0.6501524416390799]"
+MIS has 6 required sheets,True,"['Executive_Summary', 'Plant_Performance', 'Supplier_Performance', 'Delayed_Orders', 'High_Risk_Orders', 'Inventory_Risk']"
+Charts generated,True,8
+Syntax: generate_data.py,True,"readsheet_warmup.py"", line 704, in _warm_collaboration_flows
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py"", line 30820, in hydrate_crdt_from_proto
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py"", line 749, in __call__
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py"", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+"
+Fresh data generation execution,True,"readsheet_warmup.py"", line 704, in _warm_collaboration_flows
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py"", line 30820, in hydrate_crdt_from_proto
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py"", line 749, in __call__
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py"", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+"
+Pipeline rerun after fresh generation,True,"readsheet_warmup.py"", line 704, in _warm_collaboration_flows
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py"", line 30820, in hydrate_crdt_from_proto
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py"", line 749, in __call__
+  File ""/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py"", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
+"
+README exists,True,
+README non-empty,True,
+Correct selected model,True,
+Portfolio disclosure included,True,
+Run instructions included,True,

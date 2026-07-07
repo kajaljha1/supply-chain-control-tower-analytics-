@@ -1,0 +1,11 @@
+Check,Count
+Raw order rows,50000
+Duplicate OrderLineID,0
+Invalid PlantID,0
+Invalid ProductID,0
+Invalid CustomerID,0
+Non-positive OrderQty,0
+Requested date before order date,0
+Actual delivery before order date,0
+Order value IQR outliers retained,775
+Clean order rows,50000

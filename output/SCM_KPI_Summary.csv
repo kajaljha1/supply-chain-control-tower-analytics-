@@ -1,0 +1,16 @@
+KPI,Value
+Total Orders,50000.0
+Total Order Value,5220841439.0
+Delivered Orders,38889.0
+Pending Orders,9597.0
+Delayed Delivered Orders,5191.0
+Delay %,13.348247576435496
+OTIF %,79.82462907248836
+On-Time Delivery %,86.6517524235645
+Partial Shipment Rate %,7.966262953534418
+Cancellation Rate %,3.028
+Avg Order Cycle Days,24.31584766900666
+Avg Delivery Delay Days,3.159506838759391
+Stockout Rate %,10.395027624309392
+Supplier OTD %,51.74000000000001
+Procurement Fill Rate %,98.728363344885
